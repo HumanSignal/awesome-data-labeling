@@ -14,6 +14,7 @@ A curated list of awesome data labeling tools
 * [OpenLabeling](https://github.com/Cartucho/OpenLabeling) - Label images and video for Computer Vision applications
 * [imagetagger](https://github.com/bit-bots/imagetagger) - An open source online platform for collaborative image labeling
 * [Alturos.ImageAnnotation](https://github.com/AlturosDestinations/Alturos.ImageAnnotation) - A collaborative tool for labeling image data
+* [planetary-computer-stac-esg-mcp](https://www.mcpstamp.com/free-servers/planetary-computer-stac-esg-mcp/) - Open-source MCP server for querying Sentinel-2 imagery and land cover datasets from Microsoft Planetary Computer STAC catalogs.
 * [deeplabel](https://github.com/jveitchmichaelis/deeplabel) - A cross-platform image annotation tool for machine learning
 * [MedTagger](https://github.com/medtagger/MedTagger) - A collaborative framework for annotating medical datasets using crowdsourcing.
 * [Labelbox](https://github.com/Labelbox/Labelbox) - Labelbox is the fastest way to annotate data to build and ship computer vision applications
